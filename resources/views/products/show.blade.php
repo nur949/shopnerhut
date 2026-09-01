@@ -110,13 +110,25 @@
                 flex-direction: column !important;
                 grid-template-columns: 100% !important;
                 width: 100% !important;
+                gap: 1.25rem !important;
             }
 
             .product__gallery,
             .product__info,
-            .product__sidebar {
+            .product__sidebar,
+            .xzoom-container {
                 width: 100% !important;
                 max-width: 100% !important;
+            }
+
+            .product__name {
+                font-size: 1.35rem !important;
+                line-height: 1.35 !important;
+                word-wrap: break-word !important;
+            }
+
+            .product__actions-item {
+                width: 100% !important;
             }
 
             .zoom-control {
@@ -140,11 +152,61 @@
         @media (max-width: 576px) {
             .xzoom-container {
                 width: 100% !important;
+                margin: 0 auto !important;
             }
+
+            .original {
+                width: 100% !important;
+            }
+
             .xzoom {
                 width: 100% !important;
                 height: auto !important;
                 max-width: 100% !important;
+                border-radius: 8px;
+                object-fit: contain !important;
+            }
+
+            .xzoom-thumbs {
+                display: flex !important;
+                flex-wrap: wrap !important;
+                gap: 6px !important;
+                justify-content: flex-start !important;
+                margin-top: 8px !important;
+            }
+
+            .xzoom-gallery {
+                width: 58px !important;
+                height: 58px !important;
+                object-fit: cover !important;
+                border-radius: 4px;
+            }
+
+            #accordion .card-link {
+                padding: 12px 16px !important;
+                font-size: 16px !important;
+            }
+
+            #accordion .card-body {
+                padding: 12px !important;
+                font-size: 14px !important;
+                line-height: 1.6 !important;
+            }
+
+            #accordion .card-body img {
+                max-width: 100% !important;
+                height: auto !important;
+                border-radius: 6px;
+            }
+
+            .btn-lg {
+                padding: 12px 16px !important;
+                font-size: 16px !important;
+            }
+
+            .call-for-order {
+                font-size: 13px !important;
+                padding: 10px !important;
             }
         }
     </style>
