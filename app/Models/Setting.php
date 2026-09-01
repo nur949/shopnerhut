@@ -67,8 +67,12 @@ class Setting extends Model
                     'customer_login' => false,
                 ];
             } else {
-                if (is_array($settings['show_option'])) {
+                if (is_string($settings['show_option'])) {
+                    $settings['show_option'] = (object) (json_decode($settings['show_option'], true) ?? []);
+                } elseif (is_array($settings['show_option'])) {
                     $settings['show_option'] = (object) $settings['show_option'];
+                } elseif (! is_object($settings['show_option'])) {
+                    $settings['show_option'] = (object) [];
                 }
                 if (! isset($settings['show_option']->customer_login)) {
                     $settings['show_option']->customer_login = false;
