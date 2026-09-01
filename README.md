@@ -1,4 +1,4 @@
-# HotashKom - E-Commerce Platform
+# Shopnerhut - E-Commerce Platform
 
 [![License](https://img.shields.io/badge/license-Restricted-red)](LICENSE.md)
 
